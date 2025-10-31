@@ -1,0 +1,13 @@
+# AWS OIDC Configuration
+export AWS_ROLE_ARN="arn:aws:iam::123456789012:role/YourOIDCRole"
+export AWS_ROLE_SESSION_NAME="oidc-session"
+export AWS_REGION="us-east-1"
+
+# OIDC Provider Configuration
+export OIDC_ISSUER="https://your-oidc-provider.com"
+export OIDC_AUDIENCE="sts.amazonaws.com"
+export OIDC_SUBJECT="service-account"
+export OIDC_TOKEN_DURATION_SECONDS="3600"
+
+# S3 Bucket for testing
+export S3_BUCKET_NAME="your-s3-bucket-name"
